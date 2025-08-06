@@ -57,7 +57,7 @@ export default function BirthdayApp() {
       </AnimatePresence>
 
       {/* Watermark */}
-      <motion.div
+      {/* <motion.div
         initial={{ x: 100, opacity: 0 }}
         animate={{ x: 0, opacity: 1 }}
         transition={{
@@ -65,8 +65,8 @@ export default function BirthdayApp() {
           delay: 1,
         }}
         className="fixed bottom-4 right-4 text-[13px] text-white/40 pointer-events-none z-50 font-light">
-        @anujbuilds
-      </motion.div>
+        
+      </motion.div> */}
     </div>
   )
 }
